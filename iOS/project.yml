@@ -35,7 +35,6 @@ targets:
     platform: iOS
     sources:
       - path: ConsignlyConsignmentLogTests
-      - path: ConsignlyConsignmentLog.storekit
     dependencies:
       - target: ConsignlyConsignmentLog
     settings:
